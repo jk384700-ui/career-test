@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>성장유형 탐색소</title>
+<style>
+:root{--bg:#fff7ec;--card:#fff;--text:#202124;--muted:#6b7280;--line:#eee2d2;--primary:#5b6ee1;--soft:#eef1ff;--yellow:#ffe7a8;--green:#ddf7e8;--pink:#ffe2ea;--blue:#dff2ff;}
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Pretendard,"Noto Sans KR",sans-serif;background:radial-gradient(circle at top,#fff 0,#fff7ec 35%,#f8fbff 100%);color:var(--text)}
+.wrap{max-width:430px;margin:0 auto;min-height:100vh;padding:18px 18px 40px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.brand{font-size:13px;color:#777;font-weight:700}.pill{background:#fff;border:1px solid var(--line);padding:7px 10px;border-radius:999px;font-size:12px;color:#555}.card{background:rgba(255,255,255,.92);border:1px solid rgba(238,226,210,.9);border-radius:28px;box-shadow:0 18px 45px rgba(91,72,43,.08);padding:24px}.center{text-align:center}.logo{font-size:54px;margin:16px 0 8px}.h1{font-size:31px;line-height:1.15;font-weight:900;letter-spacing:-1.2px;margin:0}.sub{font-size:15px;line-height:1.7;color:#666;margin:18px 0 22px}.btn{width:100%;border:0;border-radius:18px;padding:16px 18px;font-weight:900;font-size:16px;cursor:pointer;background:#202124;color:#fff;box-shadow:0 10px 25px rgba(32,33,36,.16);margin-top:10px}.btn.secondary{background:#fff;color:#202124;border:1px solid #e8e1d8;box-shadow:none}.btn.primary{background:var(--primary)}.mini{font-size:12px;color:#777;margin-top:14px}.progress{height:9px;background:#efe7db;border-radius:999px;overflow:hidden;margin:18px 0}.progress>div{height:100%;background:linear-gradient(90deg,#7b8cff,#9fe3c0);border-radius:999px;transition:.25s}.qno{font-weight:900;color:var(--primary);font-size:14px}.qtitle{font-size:24px;line-height:1.35;font-weight:900;letter-spacing:-.8px;margin:10px 0 18px}.option{background:#fff;border:1px solid #ede5dc;border-radius:20px;padding:16px;margin:10px 0;cursor:pointer;font-weight:800;line-height:1.45;transition:.15s}.option:hover{transform:translateY(-2px);border-color:#b8c0ff;background:#f7f8ff}.jelly{width:132px;height:120px;margin:8px auto 16px;position:relative}.body{width:110px;height:94px;border-radius:48% 52% 45% 55%;position:absolute;left:11px;bottom:0;background:linear-gradient(135deg,#ffe6a6,#ffd0de);box-shadow:inset -10px -12px 0 rgba(0,0,0,.04),0 16px 28px rgba(0,0,0,.08)}.eye{width:9px;height:9px;background:#333;border-radius:50%;position:absolute;top:48px}.eye.l{left:43px}.eye.r{right:43px}.mouth{width:22px;height:10px;border-bottom:3px solid #333;border-radius:0 0 22px 22px;position:absolute;left:55px;top:60px}.prop{position:absolute;font-size:44px;right:-2px;top:0}.cloud{position:absolute;left:0;top:12px;font-size:38px;opacity:.85}.type-badge{display:inline-block;padding:8px 12px;border-radius:999px;background:var(--soft);color:#4355ce;font-size:13px;font-weight:900;margin-bottom:10px}.result-title{font-size:27px;font-weight:950;letter-spacing:-1px;line-height:1.2;margin:0}.desc{background:#fafafa;border-radius:20px;padding:17px;line-height:1.65;color:#50545c;font-size:14.5px;margin:16px 0}.programs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.program{background:#fff;border:1px solid #eee;border-radius:16px;padding:13px;font-size:13px;font-weight:850;min-height:58px;display:flex;align-items:center}.section-title{font-size:17px;font-weight:950;margin:22px 0 10px}.barrow{margin:12px 0}.barlabel{display:flex;justify-content:space-between;font-size:13px;font-weight:850;margin-bottom:6px}.bar{height:12px;background:#eef0f4;border-radius:999px;overflow:hidden}.bar span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#6f7df0,#a6e6bf)}.footer{font-size:12px;text-align:center;color:#888;margin-top:20px}.hide{display:none}.admin-row{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #eee;border-radius:16px;padding:14px;margin:9px 0;font-weight:900}.linkgrid{display:grid;grid-template-columns:1fr;gap:8px}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#202124;color:#fff;border-radius:999px;padding:11px 15px;font-size:13px;opacity:0;pointer-events:none;transition:.25s}.toast.show{opacity:1}.small-note{font-size:12px;color:#777;line-height:1.6;background:#fff7d9;border-radius:14px;padding:12px;margin-top:12px}
+@media (max-width:360px){.h1{font-size:27px}.qtitle{font-size:21px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div class="brand">백석대학교 대학일자리플러스센터</div><button class="pill" onclick="showAdmin()">관리자</button></div>
+  <section id="start" class="card center">
+    <div class="logo">🧪</div>
+    <h1 class="h1">성장유형<br>탐색소</h1>
+    <p class="sub">취업 준비라는 말이 조금 무겁게 느껴질 때,<br>지금 나에게 필요한 성장 경험을<br>가볍게 찾아보는 1분 테스트예요.</p>
+    <button class="btn primary" onclick="startTest()">시작하기</button>
+    <button class="btn secondary" onclick="sampleResult()">결과 샘플 보기</button>
+    <div class="mini">졸업생 · 졸업예정자 · 지역청년 모두 참여 가능</div>
+  </section>
+
+  <section id="quiz" class="card hide">
+    <div class="qno" id="qno"></div>
+    <div class="progress"><div id="prog"></div></div>
+    <div class="qtitle" id="qtitle"></div>
+    <div id="options"></div>
+  </section>
+
+  <section id="result" class="card hide">
+    <div id="capture">
+      <div class="center">
+        <div class="jelly"><div class="cloud" id="cloud">☁️</div><div class="prop" id="prop">🧭</div><div class="body"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div></div>
+        <div class="type-badge" id="category"></div>
+        <h2 class="result-title" id="rtype"></h2>
+        <div class="mini" id="nick"></div>
+      </div>
+      <div class="desc" id="rdesc"></div>
+      <div class="section-title">추천 프로그램</div>
+      <div class="programs" id="programs"></div>
+      <div class="section-title">나의 성장 그래프</div>
+      <div id="bars"></div>
+      <div class="footer">성장유형 탐색소 · 백석대학교 대학일자리플러스센터</div>
+    </div>
+    <div class="linkgrid">
+      <button class="btn primary" onclick="downloadImage()">결과 이미지 저장</button>
+      <button class="btn" onclick="window.open('https://best.bu.ac.kr/','_blank')">상담/프로그램 신청하기</button>
+      <button class="btn secondary" onclick="window.open('https://best.bu.ac.kr/','_blank')">BEST 홈페이지 바로가기</button>
+      <button class="btn secondary" onclick="restart()">다시 하기</button>
+    </div>
+  </section>
+
+  <section id="admin" class="card hide">
+    <h2 class="result-title">관리자 화면</h2>
+    <p class="sub" style="margin:10px 0">현재 브라우저에 저장된 테스트 결과 기준 집계입니다.</p>
+    <div id="adminStats"></div>
+    <div class="small-note">실제 운영 시에는 Google Form/Sheets 또는 Firebase 연동을 권장합니다.</div>
+    <button class="btn secondary" onclick="clearData()">데이터 초기화</button>
+    <button class="btn" onclick="restart()">처음으로</button>
+  </section>
+</div>
+<div id="toast" class="toast">복사되었습니다</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+const types={
+ explore:{name:'방향탐색형',icon:'🧭',cat:'[현직자 멘토링 프로그램]',nick:'길찾기 젤리',prop:'🧭',cloud:'☁️',desc:'당신은 다양한 직무와 진로를 탐색하며 자신에게 맞는 방향을 찾아가는 성장 단계에 있습니다. 아직 명확한 목표가 정해지지 않았더라도 괜찮습니다. 현직자와 선배의 경험을 듣고 직무 정보를 탐색하면 나에게 맞는 방향을 더 구체적으로 발견할 수 있습니다.',programs:['현직자 멘토링','졸업생 선배 멘토링','직무특강','진로·취업 상담']},
+ skill:{name:'역량장착형',icon:'🛠',cat:'[수요자 맞춤형 프로그램]',nick:'성장공방 젤리',prop:'🛠',cloud:'✨',desc:'당신은 목표를 향해 필요한 역량을 차근차근 쌓아가는 성장 단계에 있습니다. 관심 분야는 어느 정도 있지만, 실제 취업 준비를 위해 자격증, 실무교육, 자기소개서, 면접 등 구체적인 준비가 더 필요한 유형입니다.',programs:['자격증 취득 과정','자기소개서 컨설팅','면접 컨설팅','직무역량 강화 교육']},
+ exp:{name:'경험개척형',icon:'🌱',cat:'[자기주도형 프로그램]',nick:'탐험가 젤리',prop:'🎒',cloud:'🌱',desc:'당신은 직접 경험하면서 가능성을 넓혀가는 성장 단계에 있습니다. 정해진 길을 따라가기보다 나에게 필요한 활동을 찾고, 프로젝트·대외활동·실무경험을 통해 진로 방향을 구체화할 때 더 크게 성장할 수 있습니다.',programs:['자기주도형 프로그램','프로젝트형 프로그램','포트폴리오 제작 지원','실무경험 연계 프로그램']},
+ job:{name:'취업직진형',icon:'🚀',cat:'[지역기업 채용연계 프로그램]',nick:'로켓 젤리',prop:'🚀',cloud:'⭐',desc:'당신은 실제 채용시장 진입을 준비하는 성장 단계에 있습니다. 기업 정보, 채용공고, 면접 기회, 일경험 등 실질적인 취업 연결이 중요한 유형입니다. 지금은 준비한 역량을 실제 기회와 연결하는 것이 핵심입니다.',programs:['지역기업 채용연계','기업탐방','채용설명회','일경험 연계 프로그램']}
+};
+const questions=[
+['새로운 기회가 생겼을 때 나는?',[['내가 무엇을 좋아하는지 먼저 생각한다','explore'],['필요한 역량을 먼저 찾아본다','skill'],['일단 직접 경험해본다','exp'],['실제 결과로 이어질 수 있는지 본다','job']]],
+['요즘 가장 궁금한 것은?',[['어떤 직무가 나와 맞을까?','explore'],['무엇을 준비해야 할까?','skill'],['어떤 경험을 해볼 수 있을까?','exp'],['어디에 지원할 수 있을까?','job']]],
+['비교과 프로그램을 고른다면?',[['현직자 이야기 듣기','explore'],['자격증이나 실무교육 듣기','skill'],['프로젝트나 활동 참여하기','exp'],['기업 채용설명회 참여하기','job']]],
+['지금 내 상태와 가장 가까운 것은?',[['아직 방향을 찾는 중이다','explore'],['준비해야 할 역량을 정리하는 중이다','skill'],['다양한 경험을 쌓고 싶은 중이다','exp'],['실제 지원과 면접을 준비하는 중이다','job']]],
+['취업 준비라는 말을 들으면?',[['나에게 맞는 길부터 알고 싶다','explore'],['부족한 부분을 채우고 싶다','skill'],['경험을 통해 감을 잡고 싶다','exp'],['빠르게 기회를 잡고 싶다','job']]],
+['도움이 필요할 때 나는?',[['먼저 조언을 구한다','explore'],['필요한 정보를 정리한다','skill'],['직접 해보며 배운다','exp'],['바로 실행 가능한 방법을 찾는다','job']]],
+['지금 가장 필요한 지원은?',[['멘토와 직무 정보','explore'],['교육과 컨설팅','skill'],['활동과 경험 기회','exp'],['채용정보와 기업 연결','job']]],
+['나에게 가장 잘 맞는 성장 방식은?',[['다양한 이야기를 들으며 방향을 정하는 것','explore'],['필요한 능력을 하나씩 갖추는 것','skill'],['새로운 경험을 통해 가능성을 넓히는 것','exp'],['목표를 정하고 바로 도전하는 것','job']]]
+];
+let idx=0, scores={explore:0,skill:0,exp:0,job:0};
+function $(id){return document.getElementById(id)}
+function show(id){['start','quiz','result','admin'].forEach(x=>$(x).classList.add('hide'));$(id).classList.remove('hide');window.scrollTo(0,0)}
+function startTest(){idx=0;scores={explore:0,skill:0,exp:0,job:0};show('quiz');renderQ()}
+function renderQ(){const q=questions[idx];$('qno').textContent=`Q${idx+1} / ${questions.length}`;$('prog').style.width=`${(idx/questions.length)*100}%`;$('qtitle').textContent=q[0];$('options').innerHTML='';q[1].forEach(o=>{const d=document.createElement('div');d.className='option';d.textContent=o[0];d.onclick=()=>answer(o[1]);$('options').appendChild(d)})}
+function answer(t){scores[t]++;idx++;if(idx>=questions.length){$('prog').style.width='100%';setTimeout(()=>finish(),120)}else renderQ()}
+function finish(){const order=['explore','skill','exp','job'];let top=order[0];order.forEach(k=>{if(scores[k]>scores[top]) top=k});save(top);renderResult(top);show('result')}
+function sampleResult(){scores={explore:5,skill:2,exp:1,job:0};renderResult('explore');show('result')}
+function save(top){let data=JSON.parse(localStorage.getItem('growthResults')||'[]');data.push({type:top,at:new Date().toISOString(),scores});localStorage.setItem('growthResults',JSON.stringify(data))}
+function renderResult(key){const t=types[key];$('prop').textContent=t.prop;$('cloud').textContent=t.cloud;$('category').textContent=t.cat;$('rtype').textContent=`당신은 ${t.icon} ${t.name}입니다`;$('nick').textContent=t.nick;$('rdesc').textContent=t.desc;$('programs').innerHTML=t.programs.map(p=>`<div class="program">✅ ${p}</div>`).join('');const labels={explore:'방향탐색',skill:'역량장착',exp:'경험개척',job:'취업직진'};$('bars').innerHTML=Object.keys(labels).map(k=>{let pct=Math.round((scores[k]/8)*100);return `<div class="barrow"><div class="barlabel"><span>${labels[k]}</span><span>${pct}%</span></div><div class="bar"><span style="width:${pct}%"></span></div></div>`}).join('')}
+function showAdmin(){show('admin');let data=JSON.parse(localStorage.getItem('growthResults')||'[]');let c={explore:0,skill:0,exp:0,job:0};data.forEach(r=>c[r.type]++);let max=Math.max(1,...Object.values(c));$('adminStats').innerHTML=`<div class="section-title">전체 참여자 ${data.length}명</div>`+Object.keys(c).map(k=>`<div class="admin-row"><span>${types[k].icon} ${types[k].name}</span><span>${c[k]}명</span></div><div class="bar"><span style="width:${(c[k]/max)*100}%"></span></div>`).join('')}
+function clearData(){localStorage.removeItem('growthResults');showAdmin();toast('초기화되었습니다')}
+function restart(){show('start')}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}
+async function shareResult(){const text=`나의 성장유형은 ${$('rtype').textContent.replace('당신은 ','')}! 성장유형 탐색소에서 나에게 맞는 성장 경험을 확인해보세요.`; if(navigator.share){navigator.share({title:'성장유형 탐색소',text,url:location.href}).catch(()=>{})}else{navigator.clipboard.writeText(text+' '+location.href);toast('공유 문구가 복사되었습니다')}}
+function downloadImage(){if(!window.html2canvas){toast('저장 기능 로딩 중입니다');return} toast('이미지를 저장하고 있습니다'); html2canvas($('capture'),{backgroundColor:'#ffffff',scale:2,useCORS:true}).then(canvas=>{const a=document.createElement('a');a.download='growth-type-result.png';a.href=canvas.toDataURL('image/png');document.body.appendChild(a);a.click();document.body.removeChild(a);toast('결과 이미지가 저장되었습니다')}).catch(()=>toast('이미지 저장에 실패했습니다'))}
+</script>
+</body>
+</html>
